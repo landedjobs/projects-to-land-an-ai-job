@@ -12,7 +12,7 @@
 [![Updated](https://img.shields.io/badge/updated-2026--07-00A86B)](#whats-new-2026-07)
 [![Visit Landed](https://img.shields.io/badge/Visit-Landed-6C2BD9?logo=rocket&logoColor=white)](https://www.landed.jobs/?utm_source=github&utm_medium=referral&utm_campaign=github-projects-to-land-an-ai-job&utm_content=repo-home)
 
-**12 deep, buildable AI/LLM portfolio projects that actually get people hired in 2026**: each a full brief with milestones, evals, and a deploy path.
+**12 buildable AI/LLM portfolio projects for 2026**: each a full brief with milestones, evals, and a deploy path.
 
 *Maintained by [Landed](https://www.landed.jobs/?utm_source=github&utm_medium=referral&utm_campaign=github-projects-to-land-an-ai-job&utm_content=repo-home): daily AI-native job matches, agent help with every application, and mock-interview prep.*
 
