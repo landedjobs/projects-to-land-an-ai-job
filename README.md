@@ -18,6 +18,13 @@
 
 </div>
 
+<!-- landed-apply-cta -->
+<table><tr><td>
+<b>⚡ <a href="https://app.landed.jobs/signup?from=github&amp;cta=github-guide-apply&amp;item=projects-to-land-an-ai-job&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=github-projects-to-land-an-ai-job&amp;utm_content=guide-apply">Auto-apply to AI engineer jobs that match you →</a></b><br>
+Upload your resume once. <a href="https://www.landed.jobs">landed</a> finds the roles that fit you and applies within hours of them going live, so you actually hear back.
+</td></tr></table>
+
+
 ---
 
 **The single highest-leverage thing for breaking into AI roles is a portfolio of *shipped, measured* projects.** But quantity is a trap: **one production project with proper evals beats five tutorial notebooks.** This repo is the curated **12**: each a deep brief you can actually build, with the two layers everyone else skips: an **eval report** and a **live deployment.** That's the difference between "GPT wrapper" and "hire this person."
